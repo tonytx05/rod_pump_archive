@@ -1,5 +1,5 @@
 ID,Manufacturer,Model,Geometry,Gearbox Rating (lb-in.),Structure Rating (lb),Maximum Stroke Length (in.),A,C,I,K,P,R1,R2,R3,R4,R5,Structural Unbalance (lb)
-AMC640-365-144,American,AMCOT,Conventional,640000,36500,144,180,180,180,259.56,188.38,70,60,50,0,0,400
+AMC640-356-144,American,AMCOT,Conventional,640000,35600,144,180,180,180,259.56,188.38,70,60,50,0,0,400
 BC456-365-120,Bethlehem,Conventional,Conventional,456000,36500,120,152,120,120,192.88,148.5,47,41,35,0,0,750
 LTC-2A-35,Lufkin,TC,Conventional,175725,20000,64,122.25,120,122.25,168.297,118,32,27,22,17,12,760
 SC640-305-120,Sogiant,Conventional,Conventional,640000,30500,120,155,111.06,111.02,177.11,133.46,42.01,35.12,28.23,0,0,180

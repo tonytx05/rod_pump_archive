@@ -19,7 +19,7 @@ A public archive of rod pumping equipment documents: pumping unit catalogs, dime
 
 - Columns: `ID, Manufacturer, Model, Geometry, Gearbox Rating (lb-in.), Structure Rating (lb), Maximum Stroke Length (in.), A, C, I, K, P, R1–R5, Structural Unbalance (lb)`.
 - `A, C, I, K, P` are API linkage dimensions in inches. `R1`–`R5` are crank radii in inches for each crank hole, longest stroke first. Unused holes are `0`.
-- Existing IDs mostly follow `<maker code><gearbox rating ÷ 1000>-<structure rating ÷ 100>-<max stroke>` (e.g., `AMC640-365-144`, `BC456-365-120`). The Lufkin row uses Lufkin's own designation (`LTC-2A-35`).
+- Existing IDs mostly follow `<maker code><gearbox rating ÷ 1000>-<structure rating ÷ 100>-<max stroke>` (e.g., `AMC640-356-144`, `BC456-365-120`). The Lufkin row uses Lufkin's own designation (`LTC-2A-35`).
 - Every value should trace to a source document in `Pumping Units/`. Don't add or "correct" a row without one, and check new rows against the scan (e.g., the AMCOT row comes from `Pumping Units/American AMCOT/scan002AmcotAPI.jpg`).
 - The file uses CRLF line endings with no newline after the last row. Keep that format so diffs show only real changes.
 
